@@ -1,0 +1,16 @@
+/* ParsiLine Christmas | isolated decorative layer */
+#pl-xmas{position:fixed;inset:0;z-index:2147482000;pointer-events:none;overflow:hidden;direction:ltr;contain:strict;font-family:system-ui,sans-serif;user-select:none}
+#pl-xmas *{box-sizing:border-box;pointer-events:none}
+#pl-xmas canvas{position:absolute;inset:0;width:100%;height:100%}
+#pl-xmas .pl-lights{position:absolute;top:0;left:0;width:100%;height:22px;display:flex;justify-content:space-around;border-top:2px solid #264b37;background:linear-gradient(180deg,#133b272e,transparent)}
+#pl-xmas .pl-bulb{width:7px;height:12px;border-radius:40% 40% 55% 55%;background:var(--c);box-shadow:0 0 10px 2px var(--c);transform:translateY(3px);animation:pl-twinkle 2.8s var(--d) ease-in-out infinite alternate}
+#pl-xmas .pl-scene{position:absolute;bottom:0;left:12px;width:144px;height:92px;filter:drop-shadow(0 3px 8px #0005);opacity:.94}
+#pl-xmas .pl-sleigh{position:absolute;right:0;top:48px;font-size:30px;white-space:nowrap;animation:pl-flight 38s linear infinite;filter:drop-shadow(0 2px 6px #0006)}
+@keyframes pl-flight{0%{transform:translateX(110%);opacity:0}4%{opacity:.9}42%{transform:translateX(calc(-100vw - 120px));opacity:.9}43%,100%{transform:translateX(calc(-100vw - 120px));opacity:0}}
+@keyframes pl-twinkle{from{opacity:.5}to{opacity:1}}
+#pl-xmas-toggle{position:fixed;bottom:12px;right:12px;z-index:2147482001;width:36px;height:36px;border:1px solid #ffffff50;border-radius:50%;background:#173e32e8;color:white;font:18px system-ui;cursor:pointer;box-shadow:0 3px 12px #0004;display:grid;place-items:center;padding:0;line-height:1}
+#pl-xmas-toggle:focus-visible{outline:2px solid #ffd77a;outline-offset:3px}
+#pl-xmas[hidden]{display:none!important}
+@media(max-width:600px){#pl-xmas .pl-scene{width:95px;height:62px;left:5px}#pl-xmas .pl-sleigh{font-size:23px}#pl-xmas .pl-bulb{width:5px;height:9px}#pl-xmas-toggle{width:30px;height:30px;right:6px;bottom:6px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){#pl-xmas .pl-sleigh,#pl-xmas canvas{display:none}#pl-xmas .pl-bulb{animation:none}}
+@media print{#pl-xmas,#pl-xmas-toggle{display:none!important}}
